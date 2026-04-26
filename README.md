@@ -50,17 +50,4 @@ ResumeCraft is a modern, full-stack web application designed to help users creat
    node server.js
    ```
 
-## 🌐 Deployment
 
-This project is configured for **Vercel**.
-
-1. Connect your GitHub repository to Vercel.
-2. Set the Environment Variables (`MONGO_URI`, `JWT_SECRET`) in the Vercel dashboard.
-3. The `vercel.json` file handles the routing between the static frontend and the Node.js API.
-
-## 🔑 Default Admin Credentials
-- **Email**: `admin@resumecraft.com`
-- **Password**: `adminpassword123`
-
----
-Developed with ❤️ by Antigravity.
